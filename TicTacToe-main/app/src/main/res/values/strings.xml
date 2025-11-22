@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Приложение</string>
+    <string name="click">Кликнуть</string>
+    <string name="app_text">Нажми, чтобы увидеть текст песни</string>
+</resources>
